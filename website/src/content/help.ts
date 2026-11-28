@@ -481,7 +481,7 @@ export const helpTroubleshootingGroups: readonly HelpAnswerGroup[] = [
         id: 'temporary-inbox',
         question: 'Why was my email refused?',
         paragraphs: [
-          'Temporary inboxes, the kind that disappear after a few minutes, can’t join: the window’s email has to reach you on 28 November, and it’s one sign-up per person.',
+          'Temporary inboxes, the kind that disappear after a few minutes, can’t join: the window’s email has to reach you on 5 December, and it’s one sign-up per person.',
           'Use an email you keep. Dots and +tags in Gmail addresses count as the same inbox.',
         ],
         links: [helpLinks.waitlist],

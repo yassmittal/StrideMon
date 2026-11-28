@@ -10,16 +10,16 @@ import { helpPath, sectionIds, supportEmail, xAccountHandle, xAccountUrl } from 
  * times in the API's config: change them here too.
  */
 export const plannedPassScheduleTimes: PassScheduleTimes = {
-  waitlistWindowStartsAt: '2026-11-28T14:30:00.000Z',
-  openMintStartsAt: '2026-11-30T14:30:00.000Z',
-  backupOpeningAt: '2026-12-14T14:30:00.000Z',
+  waitlistWindowStartsAt: '2026-12-05T14:30:00.000Z',
+  openMintStartsAt: '2026-12-07T14:30:00.000Z',
+  backupOpeningAt: '2026-12-21T14:30:00.000Z',
 }
 
 /**
  * When the early hour starts (D-058): `PASS_EARLY_HOUR_MINUTES` (60) before the waitlist window,
  * 19:00 IST. Invited friends count until then (D-056). Keep it equal to the API's settings.
  */
-export const plannedEarlyHourStartsAt = '2026-11-28T13:30:00.000Z'
+export const plannedEarlyHourStartsAt = '2026-12-05T13:30:00.000Z'
 
 /** Friends who must confirm their email, and the passes the early hour mints at most (D-056, D-058). */
 export const earlyHourRules = { requiredFriendCount: 3, mintLimit: 250 } as const

@@ -11,7 +11,7 @@ import { siteUrl, waitlistPagePath, xAccountHandle } from './site'
 export const waitlistContent = {
   heading: 'Mint 48 hours before everyone else.',
   /** What and when, in one line (D-073). The early hour waits until after joining (D-059). */
-  intro: 'Join the waitlist for a free Founding Pass. Minting opens 28 November.',
+  intro: 'Join the waitlist for a free Founding Pass. Minting opens 5 December.',
   googleInAppBrowserNote:
     'Google sign-in doesn’t work inside this app. Use your email, or open this page in Chrome or Safari.',
   orLabel: 'or',
@@ -159,7 +159,7 @@ export const waitlistProblemContent: Record<WaitlistProblemKey, { title: string;
   },
   emailDisposable: {
     title: 'That looks like a temporary inbox.',
-    text: 'Use an email you’ll still have on 28 November: the window’s email goes there.',
+    text: 'Use an email you’ll still have on 5 December: the window’s email goes there.',
   },
   turnstileFailed: {
     title: 'The robot check didn’t pass.',
@@ -261,7 +261,7 @@ export const waitlistShareText = [
  * friend, not an ad. No hashtags, no emoji, nothing about value. The link follows it.
  */
 export const inviteShareText =
-  'I’m on the StrideMon waitlist. On 28 November, 1,000 free Founding Passes open, each a different Sneaker design, and the waitlist picks first. It only takes an email:'
+  'I’m on the StrideMon waitlist. On 5 December, 1,000 free Founding Passes open, each a different Sneaker design, and the waitlist picks first. It only takes an email:'
 
 /** `/waitlist`, the page a shared post links to, and its share image (D-055). */
 export const waitlistPageContent = {

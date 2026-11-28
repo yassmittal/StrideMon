@@ -110,7 +110,7 @@ export const llmsFullTextPath = '/llms-full.txt'
  * structured data's `dateModified` and `/llms.txt`. Change it with real copy changes, not on every
  * deploy.
  */
-export const contentUpdatedOn = '2026-10-23'
+export const contentUpdatedOn = '2026-11-28'
 
 /**
  * IndexNow's key (D-061). Public by design: `public/<key>.txt` must hold exactly this, so the
