@@ -72,3 +72,5 @@ SubmissionVideos/
 
 # Playwright MCP browser logs and snapshots
 .playwright-mcp/
+.vercel
+.env*

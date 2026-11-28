@@ -232,9 +232,8 @@ Measurements are in `showroom/README.md`. **Part 5 (launch, D-069) is built** (2
 (a strict CSP), Vercel Analytics, robots and sitemap, the website's links (`showroomUrl` in
 `site.ts`: `/pass`, every pass page, the landing page, `/help#showroom`, `llms.txt`), the website
 keeping a visit's first `?source=` for the waitlist, `deployment.md` §16, and the X drafts
-(`social/posts/2026-11-xx-showroom-live*.md`). Waiting for Yash to deploy it and walk it live. Its rendering findings
-are D-064: no screen-space AO (it shaded the Sneakers), glows draw under the Sneakers. Live by
-2026-11-09.
+(`social/posts/2026-11-xx-showroom-live*.md`). **Deployed and live at `https://showroom.stridemon.xyz`** (Yash, 2026-11-21). Its rendering findings
+are D-064: no screen-space AO (it shaded the Sneakers), glows draw under the Sneakers. Live since 2026-11-21.
 **Waitlist growth (2026-10-18):** `docs/waitlist-growth-plan.md` is the plan to grow the waitlist
 from 18 to 10,000 before the window (2026-11-28 14:30 UTC). Its parts are the referral early hour,
 WhatsApp and Telegram sharing, Monad's channels, YouTube, LinkedIn, one Show HN, partners and
