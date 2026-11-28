@@ -1,6 +1,7 @@
 'use client'
 
 import { useSyncExternalStore } from 'react'
+import { plannedPassScheduleTimes } from '@/content/founding-pass'
 import { passCollectionApiUrl } from '@/content/site'
 import { fetchPassCollection, type PassCollection } from './pass-collection'
 import { calculatePassSchedulePosition, isMintingPhase } from './pass-schedule'
@@ -35,7 +36,7 @@ function readRefreshMilliseconds(): number {
   const collection = state.collection
   if (collection === null) return QUIET_REFRESH_MILLISECONDS
   const { phase } = calculatePassSchedulePosition({
-    scheduleTimes: collection.scheduleTimes,
+    scheduleTimes: plannedPassScheduleTimes,
     mintedCount: collection.mintedCount,
     now: new Date(),
   })
