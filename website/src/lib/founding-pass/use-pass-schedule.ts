@@ -22,9 +22,7 @@ export type PassScheduleView = {
 export function usePassSchedule(intervalMilliseconds: number): PassScheduleView {
   const { collection } = usePassCollection()
   const now = useNow(intervalMilliseconds)
-  // Temporary override while the hosted API's .env still has the 28 Nov schedule:
-  // ignore `collection?.scheduleTimes` so the UI stays in preview until 5 Dec.
-  const scheduleTimes = plannedPassScheduleTimes
+  const scheduleTimes = collection?.scheduleTimes ?? plannedPassScheduleTimes
   const position =
     now === null
       ? null
